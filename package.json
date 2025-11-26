@@ -1,0 +1,35 @@
+{
+    "name": "three-lightning",
+    "version": "0.0.1",
+    "description": "⚠️ Work-in-progress placeholder for the three-lightning package. API will change.",
+    "type": "module",
+    "main": "./index.js",
+    "module": "./index.js",
+    "exports": {
+        ".": "./index.js",
+        "./core": "./index.js",
+        "./r3f": "./index.js"
+    },
+    "files": [
+        "index.js",
+        "README.md",
+        "LICENSE"
+    ],
+    "keywords": [
+        "three",
+        "threejs",
+        "lightning",
+        "shader",
+        "webgl"
+    ],
+    "author": "artcodev",
+    "license": "MIT",
+    "repository": {
+        "type": "git",
+        "url": "git+https://github.com/artcodev/three-lightning.git"
+    },
+    "bugs": {
+        "url": "https://github.com/artcodev/three-lightning/issues"
+    },
+    "homepage": "https://github.com/artcodev/three-lightning#readme"
+}
